@@ -1,0 +1,65 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "StringerCAD Public Agent Discovery & Verification API",
+    "version": "30.0.0",
+    "description": "StringerCAD (stringercad.com) calculates code-compliant carpentry and acoustic shop packages in Imperial (inches) or Metric (mm) on US Letter or ISO A4 paper across 4 engines: IRC R311.7.5 deck/interior stair stringers (with automatic Step #1 finished-tread drop and minimum 3.5\" throat thickness check), common & hip/valley roof rafters (17-base plumb/seat birdsmouth math up to 18:12 pitch), segmented woodturning bowl rings, and Helmholtz-tuned ported/folded-horn subwoofer enclosures.",
+    "contact": {
+      "name": "Alex Gao · DimDesk Engineering Suite",
+      "url": "https://dimdesk.com",
+      "email": "support@dimdesk.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://stringercad.com",
+      "description": "Cloudflare Global Edge Production"
+    }
+  ],
+  "paths": {
+    "/ai-knowledge-graph.json": {
+      "get": {
+        "operationId": "getKnowledgeGraph",
+        "summary": "Retrieve verified engineering/regulatory standards, quantitative stats, and pricing graph",
+        "responses": {
+          "200": {
+            "description": "JSON Knowledge Graph"
+          }
+        }
+      }
+    },
+    "/pricing.md": {
+      "get": {
+        "operationId": "getPricingMarkdown",
+        "summary": "Retrieve Stripe-verified pricing tiers and exact unpacked ZIP deliverable manifest",
+        "responses": {
+          "200": {
+            "description": "Markdown pricing specification"
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsIndex",
+        "summary": "Retrieve concise LLM navigation and preset index",
+        "responses": {
+          "200": {
+            "description": "RFC llms.txt markdown"
+          }
+        }
+      }
+    },
+    "/okf/index.md": {
+      "get": {
+        "operationId": "getOkfBundleIndex",
+        "summary": "Retrieve Open Knowledge Format (OKF v0.1) cross-linked concept index",
+        "responses": {
+          "200": {
+            "description": "OKF Markdown index"
+          }
+        }
+      }
+    }
+  }
+}

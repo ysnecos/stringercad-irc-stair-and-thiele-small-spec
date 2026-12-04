@@ -1,0 +1,9 @@
+# 120-Inch (10-Foot) Upper Deck 16-Riser LVL Stringer Calculator
+
+Pre-calibrated 120-Inch (10-Foot) Upper Deck 16-Riser LVL Stringer Calculator (Total Rise 120.0 in · Target Rise 7.5 in · Run 11.0 in · Tread 1.5 in · LVL_14) — instant browser 3D/2D CAD, 1:1 printable multi-page tiled shop PDF & AutoCAD R12 .DXF.
+
+- Canonical Studio URL: https://stringercad.com/templates/120-inch-total-rise-16-riser-two-story-deck-stair.html
+- Engine: `stair-stringer` (120-IN 10FT RISE)
+- Pre-Loaded Geometry: `Total Rise 120.0 in · Target Rise 7.5 in · Run 11.0 in · Tread 1.5 in · LVL_14`
+- Deliverables: `1:1` Multi-Page Tiled Shop `.PDF`, AutoCAD R12 `.DXF`, Cut-List `.CSV`
+- Pricing: `$9.90` Single 24h Pass | `$16.00/mo` Pro Shop | `$139.00/yr` Annual · Support: `support@dimdesk.com` (Alex Gao)
