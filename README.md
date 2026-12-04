@@ -113,3 +113,9 @@ StringerCAD (stringercad.com) calculates code-compliant carpentry and acoustic s
 - [https://stringercad.com/templates/5-4-x-6-pressure-treated-double-board-tread-stair.html](https://stringercad.com/templates/5-4-x-6-pressure-treated-double-board-tread-stair.html)
 - [https://stringercad.com/templates/5-foot-porch-railing-2x2-spindle-spacing-calculator.html](https://stringercad.com/templates/5-foot-porch-railing-2x2-spindle-spacing-calculator.html)
 - [https://stringercad.com/templates/5-step-deck-stringer-bottom-drop.html](https://stringercad.com/templates/5-step-deck-stringer-bottom-drop.html)
+
+## Quick-Start Zero-Dependency Python CLI
+
+```bash
+python3 tools/quick_calculator.py
+```
